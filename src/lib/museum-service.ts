@@ -32,11 +32,27 @@ export const ProposeExhibitSchema = z.object({
 
 export type ProposeExhibitInput = z.infer<typeof ProposeExhibitSchema>;
 
+// GS-MEM-02 : cache mémoire léger des index normalisés pour éviter N normalisations Unicode par recherche
+const normalizedHaystackCache = new Map<string, string>();
+
 function normalize(text: string): string {
   return text
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '');
+}
+
+function getNormalizedHaystack(ex: Exhibit): string {
+  const cached = normalizedHaystackCache.get(ex.id);
+  if (cached !== undefined) return cached;
+  const computed = normalize(
+    `${ex.title} ${ex.summary} ${ex.story} ${ex.inventor} ${ex.location} ${ex.room} ${ex.year}`
+  );
+  if (normalizedHaystackCache.size > 200) {
+    normalizedHaystackCache.clear();
+  }
+  normalizedHaystackCache.set(ex.id, computed);
+  return computed;
 }
 
 export async function searchExhibits(params: {
@@ -56,9 +72,7 @@ export async function searchExhibits(params: {
     if (params.minYear !== undefined && ex.year < params.minYear) return false;
     if (params.maxYear !== undefined && ex.year > params.maxYear) return false;
     if (terms.length > 0) {
-      const haystack = normalize(
-        `${ex.title} ${ex.summary} ${ex.story} ${ex.inventor} ${ex.location} ${ex.room} ${ex.year}`
-      );
+      const haystack = getNormalizedHaystack(ex);
       return terms.some((term) => haystack.includes(term));
     }
     return true;

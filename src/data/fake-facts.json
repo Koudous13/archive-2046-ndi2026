@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ff-1",
+    "exhibitId": "crispr-2012",
+    "fakeFact": "INTOX : Modifier l'ADN demande toujours des robots géants hors de prix.",
+    "trueFact": "VRAI (2012) : CRISPR-Cas9 agit comme des ciseaux moléculaires précis et accessibles.",
+    "year": 2012,
+    "room": "sante"
+  },
+  {
+    "id": "ff-2",
+    "exhibitId": "arbre-vent-2015",
+    "fakeFact": "INTOX : Une éolienne ne peut jamais tourner en ville sans vent violent.",
+    "trueFact": "VRAI (2015) : L'Arbre à Vent capte les brises urbaines faibles en silence.",
+    "year": 2015,
+    "room": "insolite"
+  },
+  {
+    "id": "ff-3",
+    "exhibitId": "arnm-2020",
+    "fakeFact": "INTOX : La technologie ARNm a été improvisée en 6 mois en 2020.",
+    "trueFact": "VRAI (2020) : Elle repose sur plus de 30 ans de recherches fondamentales (Karikó & Weissman).",
+    "year": 2020,
+    "room": "sante"
+  },
+  {
+    "id": "ff-4",
+    "exhibitId": "alphafold-2021",
+    "fakeFact": "INTOX : L'IA ne sert qu'à générer des mèmes et des textes marketing.",
+    "trueFact": "VRAI (2021) : AlphaFold a cartographié 200M+ protéines en accès libre pour la médecine.",
+    "year": 2021,
+    "room": "sante"
+  },
+  {
+    "id": "ff-5",
+    "exhibitId": "jwst-2022",
+    "fakeFact": "INTOX : James Webb orbite juste autour de la Terre comme l'ISS.",
+    "trueFact": "VRAI (2022) : Il observe l'Univers depuis le point L2, à 1,5 million de km.",
+    "year": 2022,
+    "room": "espace"
+  },
+  {
+    "id": "ff-6",
+    "exhibitId": "enzyme-pet-2024",
+    "fakeFact": "INTOX : Le plastique PET ne peut être recyclé que 2 ou 3 fois maximum.",
+    "trueFact": "VRAI (2024) : Des enzymes recyclent le PET en monomères purs à l'infini.",
+    "year": 2024,
+    "room": "climat"
+  },
+  {
+    "id": "ff-7",
+    "exhibitId": "lepine-eau-2025",
+    "fakeFact": "INTOX : Impossible de produire de l'eau potable dans le désert sans électricité.",
+    "trueFact": "VRAI (2025) : Un condenseur passif primé récolte jusqu'à 12 L de rosée par nuit.",
+    "year": 2025,
+    "room": "insolite"
+  },
+  {
+    "id": "ff-8",
+    "exhibitId": "batterie-sodium-2029",
+    "fakeFact": "INTOX : Sans lithium rare, on ne peut pas stocker l'énergie solaire chez soi.",
+    "trueFact": "VRAI (2029) : Les batteries Sodium-Eau au sel marin sont sûres et 100 % recyclables.",
+    "year": 2029,
+    "room": "climat"
+  },
+  {
+    "id": "ff-9",
+    "exhibitId": "signes-2031",
+    "fakeFact": "INTOX : Les outils IA d'accessibilité exigent toujours un gros cloud payant.",
+    "trueFact": "VRAI (2031) : Le Pont des Langues des Signes tourne hors-ligne et en open-source.",
+    "year": 2031,
+    "room": "insolite"
+  },
+  {
+    "id": "ff-10",
+    "exhibitId": "mycelium-2035",
+    "fakeFact": "INTOX : Construire solide impose forcément du ciment ultra polluant.",
+    "trueFact": "VRAI (2035) : Le béton de mycélium absorbe du CO2 et s'auto-cicatrise.",
+    "year": 2035,
+    "room": "climat"
+  },
+  {
+    "id": "ff-11",
+    "exhibitId": "nettoyage-orbite-2039",
+    "fakeFact": "INTOX : Les débris spatiaux sont condamnés à tourner éternellement sans solution.",
+    "trueFact": "VRAI (2039) : Des essaims aimantés coopératifs ont déjà nettoyé 14 000 débris.",
+    "year": 2039,
+    "room": "espace"
+  },
+  {
+    "id": "ff-12",
+    "exhibitId": "adn-archive-2046",
+    "fakeFact": "INTOX : Un disque dur classique suffit pour conserver le savoir sur 1 000 ans.",
+    "trueFact": "VRAI (2046) : L'ADN synthétique préserve les archives de l'Humanité pendant 10 000 ans.",
+    "year": 2046,
+    "room": "espace"
+  }
+]

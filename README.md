@@ -1,6 +1,8 @@
 # L'Archive 2046 — Musée des Réussites de l'Humanité (2006–2046)
 
 > **La Nuit de l'Info 2026 (20ᵉ édition)** · Équipe **CHILL BREAKERS**
+> **Site en ligne :** https://archive-2046.vercel.app
+> **Serveur MCP (HTTP) :** `https://archive-2046.vercel.app/api/mcp`
 > **Stack :** Next.js 16 (App Router) · TypeScript · Tailwind CSS · Vercel · API Groq · MCP SDK · Upstash Redis *(avec fallback mémoire local)*
 
 ---
@@ -25,7 +27,7 @@ Projetés vingt ans dans le futur en **2046** par le prompt d'une obscure IA, no
 
 ## Brancher un client MCP (Défi Cyberg — *IA qu'à demander*)
 
-Notre serveur MCP est exposé en **Streamable HTTP** sur `/api/mcp` (ex. `https://<votre-deploiement>.vercel.app/api/mcp` ou `http://localhost:3000/api/mcp` en local).
+Notre serveur MCP est exposé en **Streamable HTTP** sur `/api/mcp` (`https://archive-2046.vercel.app/api/mcp` en production ou `http://localhost:3000/api/mcp` en local).
 
 ### Configuration Claude Desktop / Cursor / VS Code / MCP Inspector
 
@@ -34,7 +36,7 @@ Notre serveur MCP est exposé en **Streamable HTTP** sur `/api/mcp` (ex. `https:
   "mcpServers": {
     "archive-2046-museum": {
       "type": "http",
-      "url": "https://<votre-deploiement>.vercel.app/api/mcp"
+      "url": "https://archive-2046.vercel.app/api/mcp"
     }
   }
 }
